@@ -61,11 +61,11 @@ Desarrollador **Fullstack** con más de 2 años de experiencia construyendo prod
 
 ### 📋 Actividad reciente
 <!--RECENT_ACTIVITY:start-->
-1. ⬆️ Pushed 4 commit(s) to [Jhonjandrysdev/prueba-MGPanel](https://github.com/Jhonjandrysdev/prueba-MGPanel)<br>
-2. ⬆️ Pushed 3 commit(s) to [Jhonjandrysdev/prueba-MGPanel](https://github.com/Jhonjandrysdev/prueba-MGPanel)<br>
-3. ⬆️ Pushed 4 commit(s) to [Jhonjandrysdev/prueba-MGPanel](https://github.com/Jhonjandrysdev/prueba-MGPanel)<br>
-4. 📔 Created new repository [Jhonjandrysdev/prueba-MGPanel](https://github.com/Jhonjandrysdev/prueba-MGPanel)<br>
-5. ⬆️ Pushed 3 commit(s) to [Jhonjandrysdev/Mokepon-Platzi](https://github.com/Jhonjandrysdev/Mokepon-Platzi)<br>
+1. 💪 Opened PR [#49](undefined) in [Jhonjandrysdev/BetsyPeinados](https://github.com/Jhonjandrysdev/BetsyPeinados)<br>
+2. 💪 Opened PR [#48](undefined) in [Jhonjandrysdev/BetsyPeinados](https://github.com/Jhonjandrysdev/BetsyPeinados)<br>
+3. 💪 Opened PR [#47](undefined) in [Jhonjandrysdev/BetsyPeinados](https://github.com/Jhonjandrysdev/BetsyPeinados)<br>
+4. 💪 Opened PR [#46](undefined) in [Jhonjandrysdev/BetsyPeinados](https://github.com/Jhonjandrysdev/BetsyPeinados)<br>
+5. ⬆️ Pushed undefined commit(s) to [Jhonjandrysdev/BetsyPeinados](https://github.com/Jhonjandrysdev/BetsyPeinados)<br>
 <!--RECENT_ACTIVITY:end-->
 
 <div align="center">
