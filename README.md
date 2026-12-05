@@ -61,11 +61,11 @@ Desarrollador **Fullstack** con más de 2 años de experiencia construyendo prod
 
 ### 📋 Actividad reciente
 <!--RECENT_ACTIVITY:start-->
-1. 💪 Opened PR [#4](undefined) in [Jhonjandrysdev/portfolio-astro](https://github.com/Jhonjandrysdev/portfolio-astro)<br>
-2. 💪 Opened PR [#3](undefined) in [Jhonjandrysdev/portfolio-astro](https://github.com/Jhonjandrysdev/portfolio-astro)<br>
-3. 💪 Opened PR [#2](undefined) in [Jhonjandrysdev/portfolio-astro](https://github.com/Jhonjandrysdev/portfolio-astro)<br>
-4. 💪 Opened PR [#53](undefined) in [Jhonjandrysdev/BetsyPeinados](https://github.com/Jhonjandrysdev/BetsyPeinados)<br>
-5. 💪 Opened PR [#52](undefined) in [Jhonjandrysdev/BetsyPeinados](https://github.com/Jhonjandrysdev/BetsyPeinados)<br>
+1. ⬆️ Pushed undefined commit(s) to [Jhonjandrysdev/BetsyPeinados](https://github.com/Jhonjandrysdev/BetsyPeinados)<br>
+2. ⬆️ Pushed undefined commit(s) to [Jhonjandrysdev/BetsyPeinados](https://github.com/Jhonjandrysdev/BetsyPeinados)<br>
+3. 💪 Opened PR [#4](undefined) in [Jhonjandrysdev/portfolio-astro](https://github.com/Jhonjandrysdev/portfolio-astro)<br>
+4. 💪 Opened PR [#3](undefined) in [Jhonjandrysdev/portfolio-astro](https://github.com/Jhonjandrysdev/portfolio-astro)<br>
+5. 💪 Opened PR [#2](undefined) in [Jhonjandrysdev/portfolio-astro](https://github.com/Jhonjandrysdev/portfolio-astro)<br>
 <!--RECENT_ACTIVITY:end-->
 
 <div align="center">
